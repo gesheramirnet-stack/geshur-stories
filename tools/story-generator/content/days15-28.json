@@ -1,0 +1,85 @@
+[
+  {"day": 15, "kind": "word", "word": "Obsolete", "pos": "adjective",
+   "options": ["מוחלט", "שקוף", "מיושן, שיצא משימוש"], "correct": 3,
+   "meanings": ["מיושן", "שיצא משימוש"],
+   "example_en": "Fax machines have become almost **obsolete**.",
+   "example_he": "מכשירי הפקס כמעט **יצאו משימוש**.",
+   "tip": "obsolete ≠ absolute (מוחלט). הן נשמעות דומה, אבל המשמעות שונה לגמרי!"},
+
+  {"day": 16, "kind": "sentence", "type": "completion",
+   "question": "The museum is usually crowded, but on Monday morning it was almost ___.",
+   "options": ["full", "noisy", "popular", "empty"], "correct": "D",
+   "why": "but = ניגוד. בדרך כלל המוזיאון עמוס, אבל ביום שני בבוקר הוא היה כמעט **ריק**."},
+
+  {"day": 17, "kind": "word", "word": "Persuade", "pos": "verb",
+   "options": ["לשכנע", "לרדוף אחרי", "להתעקש"], "correct": 1,
+   "meanings": ["לשכנע", "להביא מישהו לפעול"],
+   "example_en": "She **persuaded** her parents to let her travel abroad.",
+   "example_he": "היא **שכנעה** את ההורים שלה לתת לה לטוס לחו״ל.",
+   "tip": "persuade ≠ pursue (לרדוף אחרי, לשאוף ל...). קראו את כל המילה, לא רק את ההתחלה!"},
+
+  {"day": 18, "kind": "sentence", "type": "restatement",
+   "question": "The manager's decision is by no means final.",
+   "options": ["The decision may still change.", "The manager made the final decision.", "The manager decided to leave.", "Nobody knew about the decision."], "correct": "A",
+   "why": "by no means = בשום אופן לא. ההחלטה בכלל לא סופית, כלומר היא **עוד יכולה להשתנות**."},
+
+  {"day": 19, "kind": "word", "word": "Adequate", "pos": "adjective",
+   "options": ["מדויק", "מספיק, הולם", "מתקדם"], "correct": 2,
+   "meanings": ["מספיק", "הולם", "מספק"],
+   "example_en": "The hotel room was small but **adequate**.",
+   "example_he": "החדר במלון היה קטן, אבל **מספק**.",
+   "tip": "adequate ≠ accurate (מדויק). במבחן הן מופיעות יחד כדי לבלבל!"},
+
+  {"day": 20, "kind": "sentence", "type": "completion",
+   "question": "Since the old bridge was no longer ___, the city decided to close it.",
+   "options": ["famous", "crowded", "safe", "expensive"], "correct": "C",
+   "why": "Since = מכיוון ש, no longer = כבר לא. הגשר כבר לא היה **בטוח**, ולכן סגרו אותו."},
+
+  {"day": 21, "kind": "word", "word": "Hostile", "pos": "adjective",
+   "options": ["מכניס אורחים", "שליו", "עוין"], "correct": 3,
+   "meanings": ["עוין", "לא ידידותי"],
+   "example_en": "The crowd became **hostile** after the referee's decision.",
+   "example_he": "הקהל **נעשה עוין** אחרי ההחלטה של השופט.",
+   "tip": "hostile נשמעת כמו host (מארח), אבל המשמעות כמעט הפוכה: עוין!"},
+
+  {"day": 22, "kind": "sentence", "type": "completion",
+   "question": "Instead of ___ the problem, the committee chose to ignore it completely.",
+   "options": ["forgetting", "addressing", "hiding", "avoiding"], "correct": "B",
+   "why": "Instead of = במקום. במקום **לטפל** בבעיה, הוועדה בחרה להתעלם ממנה לגמרי."},
+
+  {"day": 23, "kind": "word", "word": "Deliberate", "pos": "adjective",
+   "options": ["מכוון, בכוונה", "עדין", "מהיר"], "correct": 1,
+   "meanings": ["מכוון", "מתוכנן", "בכוונה תחילה"],
+   "example_en": "It was a **deliberate** attempt to mislead the public.",
+   "example_he": "זה היה ניסיון **מכוון** להטעות את הציבור.",
+   "tip": "deliberate ≠ delicate (עדין). וכפועל, to deliberate = לשקול, להתלבט."},
+
+  {"day": 24, "kind": "sentence", "type": "restatement",
+   "question": "The new policy is anything but popular.",
+   "options": ["Everyone supports the new policy.", "The policy is popular with some people.", "Nobody has heard of the new policy.", "Most people dislike the new policy."], "correct": "D",
+   "why": "anything but = הכול חוץ מ..., כלומר **בכלל לא**. המדיניות בכלל לא פופולרית."},
+
+  {"day": 25, "kind": "word", "word": "Vulnerable", "pos": "adjective",
+   "options": ["בעל ערך", "פגיע", "נחוש"], "correct": 2,
+   "meanings": ["פגיע", "חשוף לפגיעה"],
+   "example_en": "Young children are especially **vulnerable** to the flu.",
+   "example_he": "ילדים קטנים **פגיעים** במיוחד לשפעת.",
+   "tip": "vulnerable ≠ valuable (בעל ערך). שתי מילים שונות לגמרי!"},
+
+  {"day": 26, "kind": "sentence", "type": "completion",
+   "question": "Her explanation was so ___ that even the youngest students understood it.",
+   "options": ["complicated", "long", "clear", "boring"], "correct": "C",
+   "why": "so... that = כל כך... ש. ההסבר היה כל כך **ברור**, שאפילו התלמידים הכי צעירים הבינו."},
+
+  {"day": 27, "kind": "word", "word": "Emerge", "pos": "verb",
+   "options": ["למזג, לאחד", "להיעלם", "לצוץ, להופיע"], "correct": 3,
+   "meanings": ["לצוץ", "להופיע", "להתגלות"],
+   "example_en": "New evidence **emerged** during the trial.",
+   "example_he": "ראיות חדשות **צצו** במהלך המשפט.",
+   "tip": "emerge ≠ merge (למזג). ו-emergency (מצב חירום) זה כשמשהו צץ פתאום!"},
+
+  {"day": 28, "kind": "sentence", "type": "completion",
+   "question": "The company's profits rose sharply ___ the difficult economic situation.",
+   "options": ["in spite of", "due to", "thanks to", "as a result of"], "correct": "A",
+   "why": "in spite of = למרות (כמו despite). הרווחים עלו **למרות** המצב הכלכלי הקשה."}
+]
