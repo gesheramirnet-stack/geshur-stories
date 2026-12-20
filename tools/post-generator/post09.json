@@ -1,0 +1,12 @@
+{
+ "question": "The manager was ___ to approve the plan until she saw more data.",
+ "options": [
+  "eager",
+  "reluctant",
+  "delighted",
+  "quick"
+ ],
+ "correct": "reluctant",
+ "prompt": "כתבו בתגובות מה עניתם, ואז החליקו לתשובה 👈",
+ "why": "**reluctant** = לא ששה, מהססת. היא חיכתה לעוד נתונים לפני שאישרה 🤨"
+}
